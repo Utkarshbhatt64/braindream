@@ -41,3 +41,5 @@ Both scripts download public data on first run (several hundred MB).
 - Haxby et al. (2001), Science, via `nilearn.datasets.fetch_haxby`
 - Horikawa & Kamitani (2017), Nature Communications, Generic Object Decoding:
   https://figshare.com/articles/dataset/Generic_Object_Decoding/7387130
+
+![Results](results.png)
